@@ -1,0 +1,310 @@
+/* Custom CSS untuk Tema Hijau NU - SIPNU Batola */
+
+:root {
+    --nu-green: #1a5f3e;
+    --nu-green-light: #2d8659;
+    --nu-green-dark: #0f3d27;
+    --nu-gold: #fbbf24;
+}
+
+/* Primary Button - Hijau NU */
+.btn-primary {
+    background-color: var(--nu-green) !important;
+    border-color: var(--nu-green) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: var(--nu-green-dark) !important;
+    border-color: var(--nu-green-dark) !important;
+    box-shadow: 0 0 0 0.2rem rgba(26, 95, 62, 0.25) !important;
+}
+
+/* Success Button - Hijau Muda NU */
+.btn-success {
+    background-color: var(--nu-green-light) !important;
+    border-color: var(--nu-green-light) !important;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    background-color: var(--nu-green) !important;
+    border-color: var(--nu-green) !important;
+}
+
+/* Stats Icons - Hijau NU */
+.stats-icon.purple,
+.stats-icon.blue,
+.stats-icon.green {
+    background-color: var(--nu-green) !important;
+}
+
+.stats-icon.red {
+    background-color: var(--nu-green-light) !important;
+}
+
+/* Sidebar Active */
+.sidebar-item.active .sidebar-link {
+    background-color: var(--nu-green) !important;
+}
+
+.sidebar-link:hover {
+    background-color: rgba(26, 95, 62, 0.1) !important;
+}
+
+/* Badge Primary */
+.badge.bg-primary {
+    background-color: var(--nu-green) !important;
+}
+
+/* Link Colors */
+a {
+    color: var(--nu-green);
+}
+
+a:hover {
+    color: var(--nu-green-dark);
+}
+
+/* Breadcrumb Active */
+.breadcrumb-item.active {
+    color: var(--nu-green);
+}
+
+/* Form Control Focus */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--nu-green) !important;
+    box-shadow: 0 0 0 0.2rem rgba(26, 95, 62, 0.25) !important;
+}
+
+/* Checkbox & Radio Checked */
+.form-check-input:checked {
+    background-color: var(--nu-green) !important;
+    border-color: var(--nu-green) !important;
+}
+
+/* Table Hover */
+.table-hover tbody tr:hover {
+    background-color: rgba(26, 95, 62, 0.05);
+}
+
+/* Pagination Active */
+.page-item.active .page-link {
+    background-color: var(--nu-green) !important;
+    border-color: var(--nu-green) !important;
+}
+
+.page-link {
+    color: var(--nu-green);
+}
+
+.page-link:hover {
+    color: var(--nu-green-dark);
+    background-color: rgba(26, 95, 62, 0.1);
+}
+
+/* Progress Bar */
+.progress-bar {
+    background-color: var(--nu-green) !important;
+}
+
+/* Nav Pills Active */
+.nav-pills .nav-link.active {
+    background-color: var(--nu-green) !important;
+}
+
+/* Dropdown Item Active */
+.dropdown-item.active,
+.dropdown-item:active {
+    background-color: var(--nu-green) !important;
+}
+
+/* Alert Primary */
+.alert-primary {
+    background-color: rgba(26, 95, 62, 0.1);
+    border-color: var(--nu-green);
+    color: var(--nu-green-dark);
+}
+
+/* Card Header with Primary */
+.card-header.bg-primary {
+    background-color: var(--nu-green) !important;
+}
+
+/* Text Primary */
+.text-primary {
+    color: var(--nu-green) !important;
+}
+
+/* Border Primary */
+.border-primary {
+    border-color: var(--nu-green) !important;
+}
+
+/* Background Primary */
+.bg-primary {
+    background-color: var(--nu-green) !important;
+}
+
+/* Switch Toggle */
+.form-switch .form-check-input:checked {
+    background-color: var(--nu-green) !important;
+    border-color: var(--nu-green) !important;
+}
+
+/* Spinner Border Primary */
+.spinner-border.text-primary {
+    color: var(--nu-green) !important;
+}
+
+/* List Group Item Active */
+.list-group-item.active {
+    background-color: var(--nu-green) !important;
+    border-color: var(--nu-green) !important;
+}
+
+/* Modal Header Primary */
+.modal-header.bg-primary {
+    background-color: var(--nu-green) !important;
+}
+
+/* Toast Primary */
+.toast-header.bg-primary {
+    background-color: var(--nu-green) !important;
+}
+
+/* Btn Outline Primary */
+.btn-outline-primary {
+    color: var(--nu-green) !important;
+    border-color: var(--nu-green) !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    background-color: var(--nu-green) !important;
+    border-color: var(--nu-green) !important;
+    color: white !important;
+}
+
+/* Info Button - Gold Accent untuk variasi */
+.btn-info {
+    background-color: var(--nu-gold) !important;
+    border-color: var(--nu-gold) !important;
+    color: #1f2937 !important;
+}
+
+.btn-info:hover,
+.btn-info:focus {
+    background-color: #f59e0b !important;
+    border-color: #f59e0b !important;
+    color: #1f2937 !important;
+}
+
+/* Sidebar Logo Area */
+.sidebar-header .logo a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Quick Action Buttons dengan spacing lebih baik */
+.btn-block {
+    width: 100%;
+    display: block;
+}
+
+/* Card dengan border hijau untuk highlight */
+.card.border-nu {
+    border-left: 4px solid var(--nu-green) !important;
+}
+
+/* Stats Card Enhancement */
+.stats-icon i {
+    font-size: 2rem;
+}
+
+/* Scrollbar Custom - Hijau NU */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--nu-green-light);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--nu-green);
+}
+
+/* Datatable Custom */
+.dataTable thead th {
+    background-color: var(--nu-green) !important;
+    color: white !important;
+}
+
+/* Select2 - jika digunakan */
+.select2-container--default .select2-results__option--highlighted[aria-selected] {
+    background-color: var(--nu-green) !important;
+}
+
+.select2-container--default .select2-selection--single:focus {
+    border-color: var(--nu-green) !important;
+}
+
+/* Summernote Editor - jika digunakan */
+.note-btn-primary {
+    background-color: var(--nu-green) !important;
+    border-color: var(--nu-green) !important;
+}
+
+/* Footer Enhancement */
+footer {
+    background-color: #f8f9fa;
+    border-top: 3px solid var(--nu-green);
+}
+
+/* Burger Menu Color */
+.burger-btn i {
+    color: var(--nu-green);
+}
+
+/* Sidebar Title Enhancement */
+.sidebar-title {
+    color: var(--nu-green-dark);
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+/* Avatar Border */
+.avatar {
+    border: 2px solid var(--nu-green-light);
+}
+
+/* Custom Animations */
+@keyframes pulse-green {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(26, 95, 62, 0.7);
+    }
+    50% {
+        box-shadow: 0 0 0 10px rgba(26, 95, 62, 0);
+    }
+}
+
+.pulse-green {
+    animation: pulse-green 2s infinite;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .stats-icon {
+        margin-bottom: 0.5rem;
+    }
+}

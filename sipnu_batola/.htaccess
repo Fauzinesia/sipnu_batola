@@ -1,0 +1,17 @@
+RewriteEngine On
+
+# Jika file atau direktori tidak ada, lanjutkan ke aturan berikutnya
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Jika file dengan ekstensi .php ada, gunakan itu
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# Pastikan direktori yang diakhiri dengan slash tetap berfungsi
+RewriteRule ^([^/]+)/$ $1.php [L]
+
+# Jangan rewrite file yang sudah ada
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
